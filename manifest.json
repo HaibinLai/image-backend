@@ -8,6 +8,15 @@
   },
   "entries": [
     {
+      "post": "src/content/posts/ai-tla-parsl-audit.md",
+      "source": "images/parsl-tla/cover.png",
+      "target": "2026-11/ai-tla-parsl-audit.webp",
+      "sha256": "0172bf21bb6f6213cd552ed1628aae5e484ef3b09b9daf197e6de57d7fdb87b6",
+      "inputSha256": "2321e3eb14b107c6dde6c09c6c4fcefb38461d64493e55642c30ea3726091a1b",
+      "status": "image",
+      "error": ""
+    },
+    {
       "post": "src/content/posts/research-backpropagation.md",
       "source": "generated",
       "target": "2026-09/research-backpropagation.webp",
