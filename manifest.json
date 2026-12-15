@@ -17,6 +17,15 @@
       "error": ""
     },
     {
+      "post": "src/content/posts/martian-chinese-llm-pretraining.md",
+      "source": "generated",
+      "target": "2026-12/martian-chinese-llm-pretraining.webp",
+      "sha256": "c12ebbd2a47e4f801d4962cd1829fe3295cbaf35ca1637cd85fbf0c5990db281",
+      "inputSha256": "ddc130db253c44cdcdda88433dc6063e91b062e603c4e30113a0952fa2e78b29",
+      "status": "generated",
+      "error": "no image source found"
+    },
+    {
       "post": "src/content/posts/research-backpropagation.md",
       "source": "generated",
       "target": "2026-09/research-backpropagation.webp",
